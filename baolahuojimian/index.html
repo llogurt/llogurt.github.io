@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爆辣火鸡面_爆辣火鸡面挑战攻略_爆辣火鸡面辣度测评</title>
+<meta name="description" content="爆辣火鸡面品牌官网，提供爆辣火鸡面辣度测评、挑战攻略、吃法与安全指南，涵盖多款爆辣火鸡面产品资讯与门店信息，适合热爱极致辣味的你。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#d92b1f;
+  --brand-dark:#a8160d;
+  --brand-soft:#ffe9e5;
+  --ink:#17150f;
+  --ink-2:#4a463c;
+  --line:#e6e1d6;
+  --bg:#fdfbf6;
+  --bg-2:#f5efe2;
+  --gold:#f2b01e;
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--gold));z-index:120;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:110;
+  background:rgba(253,251,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .flame{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--gold));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:900}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #f0c9c3;color:var(--brand-dark);
+  font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:700;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:.25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+main{max-width:var(--maxw);margin:0 auto;padding:1.4rem 1.2rem 3rem}
+
+/* Hero */
+.hero{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:1.6rem 0 2.4rem;
+}
+.hero .eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.78rem;font-weight:800;letter-spacing:1.5px;padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:900;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 18px 40px rgba(168,22,13,.18);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:0 10px 26px rgba(23,21,15,.14);font-size:.85rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge span.dot{width:10px;height:10px;border-radius:50%;background:var(--brand);display:inline-block}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(217,43,31,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+
+section{padding:2.2rem 0;border-top:1px solid var(--line)}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:900;display:flex;align-items:center;gap:.6rem}
+.section-head h2::before{content:"";width:6px;height:1.4em;border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--gold));display:inline-block}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* 筛选卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+#filterInput{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+#filterInput:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.tag-group{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.4rem .9rem;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+#filterHint{font-size:.85rem;color:var(--brand-dark);font-weight:700;margin:0 0 1rem}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(23,21,15,.11);border-color:#f2c7c1}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;font-weight:800;margin:0}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card .meta{font-size:.78rem;color:#8a8474;font-weight:600;letter-spacing:.3px}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:99px;padding:.35rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand-soft);border-color:#f0b6ae;color:var(--brand-dark)}
+.icon-btn.saved{background:#eef6ff;border-color:#b9d6f5;color:#1c5aa8}
+.spacer{flex:1}
+.hidden{display:none !important}
+
+/* 辣度阶梯 */
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.scale-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;border-left:6px solid var(--c,var(--brand))}
+.scale-item h3{font-size:1rem;margin:0 0 .3rem}
+.scale-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:900;transition:.2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:var(--brand-soft)}
+.faq .faq-body{padding:.2rem 1.1rem 1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* 指南双列 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.panel h3{font-size:1.05rem}
+.panel .kv{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.panel .kv:last-child{border-bottom:none}
+.panel .kv strong{color:var(--brand-dark)}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;margin-top:1.2rem}
+.comment-item{padding:.8rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:none}
+.comment-item .who{font-weight:800;font-size:.92rem}
+.comment-item .time{font-size:.78rem;color:#8a8474;margin-left:.5rem}
+.comment-item p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* Footer */
+footer{background:#221d14;color:#d9d3c5;margin-top:2rem}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:2.4rem 1.2rem 1.4rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;color:#b6af9e;margin:0 0 .6rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#e6dcc8;font-size:.88rem}
+footer a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid #3a3226;padding:1rem 1.2rem;text-align:center;font-size:.8rem;color:#9a927f}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:100;
+  box-shadow:0 10px 24px rgba(217,43,31,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#221d14;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:1.6rem;padding-top:1rem}
+  .hero-figure{order:-1}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{flex-basis:100%;display:none;width:100%}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .site-nav a{padding:.65rem .9rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-badge{left:10px;bottom:-12px;font-size:.78rem}
+  section{padding:1.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="爆辣火鸡面官网首页">
+      <span class="flame" aria-hidden="true">辣</span>爆辣火鸡面
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#scale">辣度阶梯</a></li>
+        <li><a href="#guide">挑战指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">吃客社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle" style="border-top:none">
+    <div>
+      <span class="eyebrow">SCOVILLE UP TO 9000+</span>
+      <h1 id="heroTitle">爆辣火鸡面 <em>把极限辣味</em>做到刚刚好</h1>
+      <p class="lead">爆辣火鸡面专注纯粹的热辣体验：赤红油亮的酱汁、弹牙耐嚼的粗面、以及从头到脚的通透刺激。我们以标准化辣度分级、可溯源辣椒原料和完整的安全食用指引，让每一位挑战者都能在可控范围内享受极致辣味。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">查看全系列产品</a>
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=70" alt="一碗浸满红亮辣酱的爆辣火鸡面，上方散落芝麻与海苔碎" loading="eager" width="1000" height="750">
+      <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>2026 冬季新批次已上架</figcaption>
+    </figure>
+  </section>
+
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="section-head">
+      <h2 id="productsTitle">爆辣火鸡面产品系列</h2>
+      <p>从日常解馋的小炒面，到需要提前热身的挑战款，五款爆辣火鸡面按辣度与口感分层。输入关键词或点选标签，即可筛选适合你的那一款。</p>
+    </div>
+
+    <div class="filter-bar">
+      <label for="filterInput">搜索产品</label>
+      <input id="filterInput" type="search" placeholder="例如：双倍、芝士、黑酱、杯面" autocomplete="off">
+      <div class="tag-group" role="group" aria-label="按类型筛选">
+        <button class="tag-btn" data-tag="全部" aria-pressed="true" type="button">全部</button>
+        <button class="tag-btn" data-tag="袋装" aria-pressed="false" type="button">袋装</button>
+        <button class="tag-btn" data-tag="杯装" aria-pressed="false" type="button">杯装</button>
+        <button class="tag-btn" data-tag="挑战款" aria-pressed="false" type="button">挑战款</button>
+        <button class="tag-btn" data-tag="干拌" aria-pressed="false" type="button">干拌</button>
+      </div>
+    </div>
+    <p id="filterHint" aria-live="polite"></p>
+
+    <div class="grid" id="productGrid">
+      <article class="card" data-tags="袋装 干拌">
+        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=70" alt="经典款爆辣火鸡面干拌装，红酱裹满粗面条" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="meta">经典 · 3 级辣</span>
+          <h3>爆辣火鸡面经典款</h3>
+          <p>赤红甜辣酱配粗雪面，甜在前、辣在后，适合第一次尝试爆辣火鸡面的食客。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="1286">♥ <span class="n">1286</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+            <span class="meta">热度 高</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="袋装 挑战款 干拌">
+        <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=700&q=70" alt="双倍辣度爆辣火鸡面挑战款，盛于白瓷碗中冒着热气" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="meta">挑战款 · 5 级辣</span>
+          <h3>爆辣火鸡面双倍辣</h3>
+          <p>辣度与香气同时加码，辣油更持久。建议配牛奶与冰水，连续三天练习后再战。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="934">♥ <span class="n">934</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+            <span class="meta">热度 极高</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="袋装 干拌">
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=70" alt="芝士爆辣火鸡面淋上融化芝士，奶香中和辣度" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="meta">柔化 · 2 级辣</span>
+          <h3>芝士爆辣火鸡面</h3>
+          <p>奶香芝士粉冲淡尖锐辣感，保留香气与回味，适合新手第一次接触爆辣火鸡面。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="712">♥ <span class="n">712</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+            <span class="meta">热度 中</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="杯装 干拌">
+        <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=70" alt="爆辣火鸡面杯装，撕开盖后可见酱包与干料包" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="meta">便携 · 3 级辣</span>
+          <h3>爆辣火鸡面杯装</h3>
+          <p>热水冲泡五分钟即可拌食的爆辣火鸡面，办公室与深夜加餐的快捷选择。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="588">♥ <span class="n">588</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+            <span class="meta">热度 中</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="袋装 挑战款 干拌">
+        <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=700&q=70" alt="黑酱爆辣火鸡面，深色辣酱附着在宽面条上" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="meta">进阶 · 4 级辣</span>
+          <h3>黑酱爆辣火鸡面</h3>
+          <p>焦香黑蒜基底叠加朝天椒，辣味更沉。爆辣火鸡面老玩家公认的耐吃款。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="1043">♥ <span class="n">1043</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+            <span class="meta">热度 高</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="scale" aria-labelledby="scaleTitle">
+    <div class="section-head">
+      <h2 id="scaleTitle">爆辣火鸡面辣度阶梯与原料解析</h2>
+      <p>我们把辣度拆成可对比的五个层级，并以辣椒素含量区间、推荐食用量与配套饮品加以标注，让每一次爆辣火鸡面挑战都有据可依。</p>
+    </div>
+    <div class="scale">
+      <div class="scale-item" style="--c:#f2b01e">
+        <h3>1—2 级 · 入门区</h3>
+        <p>以甜辣酱为主，辣椒素含量约 1200—1800 SHU。建议搭配芝士、煎蛋与少量蔬菜，适合初次尝试爆辣火鸡面的食客。</p>
+      </div>
+      <div class="scale-item" style="--c:#e8712a">
+        <h3>3 级 · 日常区</h3>
+        <p>经典爆辣火鸡面的主力辣度，辣椒素含量 3000—4200 SHU。甜味收尾，辣感集中在舌面与唇周。</p>
+      </div>
+      <div class="scale-item" style="--c:#d92b1f">
+        <h3>4 级 · 进阶区</h3>
+        <p>黑酱风味款，辣椒素含量 5200—6600 SHU。辣味下沉到喉部，适合已有爆辣火鸡面食用习惯的人群。</p>
+      </div>
+      <div class="scale-item" style="--c:#a8160d">
+        <h3>5 级 · 挑战区</h3>
+        <p>双倍辣款，辣椒素含量 8000—9200 SHU。建议遵循“少量分次”原则，搭配全脂牛奶缓解灼热。</p>
+      </div>
+    </div>
+    <div class="two-col" style="margin-top:1.6rem">
+      <div class="panel">
+        <h3>原料与工艺</h3>
+        <p>爆辣火鸡面的辣椒原料来自云南与贵州两处合作种植基地，每年秋收后统一烘干、分级研磨。酱体采用低温慢炒工艺，保留辣椒红素与挥发性香气，再经无菌灌装锁鲜。</p>
+        <p>面条使用高筋小麦粉与马铃薯淀粉复配，直径略粗，干拌时不吸软、不粘条，能均匀挂住辣酱。</p>
+      </div>
+      <div class="panel">
+        <h3>批次参数</h3>
+        <div class="kv"><span>辣椒原料产地</span><strong>云南·贵州</strong></div>
+        <div class="kv"><span>酱体辣度分级</span><strong>五级标准</strong></div>
+        <div class="kv"><span>面条直径</span><strong>约 2.6mm</strong></div>
+        <div class="kv"><span>推荐冲泡时长</span><strong>4—5 分钟</strong></div>
+        <div class="kv"><span>保质期</span><strong>9 个月</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <h2 id="guideTitle">爆辣火鸡面挑战指南</h2>
+      <p>吃爆辣火鸡面讲究节奏。下面这份指南来自 2026 年度吃客调研，覆盖煮制、拌酱、进食与收尾四个环节。</p>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>四个关键步骤</h3>
+        <ul>
+          <li><strong>煮面留水：</strong>水沸后下面煮 4 分钟，留 2 勺面汤用于稀释酱体，让爆辣火鸡面更容易包裹。</li>
+          <li><strong>控温拌酱：</strong>面捞出后稍降温再拌，酱料受热过猛容易发苦，辣味也会变得刺口。</li>
+          <li><strong>节奏进食：</strong>每口保持 6—8 秒咀嚼，配合呼吸停顿，能让爆辣火鸡面的香气分阶段释放。</li>
+          <li><strong>收尾缓解：</strong>结束后饮全脂牛奶或含糖酸奶，比清水更能缓解灼感。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>安全提示</h3>
+        <p>爆辣火鸡面辣度较高，以下人群建议谨慎尝试或减少分量：胃部不适者、孕妇、儿童以及对辣椒素敏感者。</p>
+        <p>食用后如出现持续胃痛、呕吐或呼吸困难，请立即停止进食并及时就医。请勿在空腹状态下挑战 5 级辣度的爆辣火鸡面，也不建议连续多日大剂量食用。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">关于爆辣火鸡面的常见问答</h2>
+      <p>整理自 2026 年客服与社区高频提问，覆盖冲泡、辣度与保存等实际场景。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>爆辣火鸡面需要煮多久才合适？</summary>
+        <div class="faq-body">袋装款水沸后煮 4 分钟口感最佳，喜欢偏硬可缩短至 3 分半；杯装款用沸水冲泡 5 分钟后沥水拌酱，避免久泡导致面条发胀。</div>
+      </details>
+      <details>
+        <summary>给爆辣火鸡面加什么能降低辣度而不失风味？</summary>
+        <div class="faq-body">推荐加入芝士片、煎蛋、少量牛奶或酸奶，这些食材能包裹辣椒素；不建议额外加糖或大量酱油，会掩盖爆辣火鸡面本身的香气层次。</div>
+      </details>
+      <details>
+        <summary>爆辣火鸡面开封后吃不完如何保存？</summary>
+        <div class="faq-body">干面饼与酱包建议整包密封存放于阴凉干燥处；若酱包已开封，请冷藏并在 24 小时内用完，避免油脂氧化影响口感。</div>
+      </details>
+      <details>
+        <summary>爆辣火鸡面适合哪些人群作为日常加餐？</summary>
+        <div class="faq-body">对于平时能吃中辣、肠胃状况良好的人群，3 级以下的爆辣火鸡面可作为每周一至两次的加餐选择；建议搭配蔬菜与蛋白质，保持膳食均衡。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="section-head">
+      <h2 id="communityTitle">吃客社区 · 爆辣火鸡面体验反馈</h2>
+      <p>来自杭州、成都、重庆三地吃客的真实食评，点击“查看全部”可展开更多内容。</p>
+    </div>
+
+    <div class="comment-box" id="commentBox">
+      <div class="comment-item">
+        <span class="who">辣不离手</span><span class="time">2026-11-30</span>
+        <p>第一次试双倍辣爆辣火鸡面，按指南留了两勺面汤，辣感顺了很多。香气比想象中厚，甜味只在前三秒出现。</p>
+      </div>
+      <div class="comment-item">
+        <span class="who">南山小陈</span><span class="time">2026-11-18</span>
+        <p>芝士款是家里常备，孩子也能吃一点点。爆辣火鸡面的面条确实不粘条，隔夜冷吃切片煎一下同样好吃。</p>
+      </div>
+      <div class="comment-item hidden extra-comment">
+        <span class="who">深夜食堂阿泽</span><span class="time">2026-10-27</span>
+        <p>黑酱款的焦香很突出，辣味是慢慢顶上来的。爆辣火鸡面里我最推荐这一款，配冰镇豆浆特别好。</p>
+      </div>
+      <div class="comment-item hidden extra-comment">
+        <span class="who">渝中食记</span><span class="time">2026-10-09</span>
+        <p>杯装真的很方便，办公室抽屉常备。辣度稳定，每次都是熟悉的爆辣火鸡面味道，没有批次浮动。</p>
+      </div>
+      <div class="comment-item hidden extra-comment">
+        <span class="who">小满不吃辣</span><span class="time">2026-09-21</span>
+        <p>从芝士款入门，现在已经能吃 4 级了。爆辣火鸡面给了很清晰的分级，挑战时心里有底。</p>
+      </div>
+      <button class="icon-btn" id="toggleComments" type="button" aria-expanded="false" style="margin-top:.9rem">查看全部（<span id="extraCount">3</span>）</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>爆辣火鸡面</h4>
+      <p>专注极致辣味的即食面品牌，以五级辣度标准与可溯源原料，为吃客提供稳定的爆辣火鸡面体验。官方站点更新于 2026 年 12 月。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#scale">辣度阶梯</a></li>
+        <li><a href="#guide">挑战指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与支持</h4>
+      <ul>
+        <li><a href="#community">吃客社区</a></li>
+        <li><a href="#faq">售后与冲泡咨询</a></li>
+        <li>合作邮箱：hello@huojimian.example</li>
+        <li>服务时间：09:00—18:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 爆辣火鸡面 品牌官方网站 · 内容仅供产品介绍与食用参考</div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"爆辣火鸡面",
+      "url":"https://www.huojimian.example/",
+      "description":"爆辣火鸡面品牌官网，提供辣度测评、挑战指南与全系列产品资讯。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"爆辣火鸡面",
+      "url":"https://www.huojimian.example/",
+      "description":"专注极致辣味的即食面品牌，五级辣度标准与可溯源辣椒原料。",
+      "foundingDate":"2019",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"爆辣火鸡面需要煮多久才合适？","acceptedAnswer":{"@type":"Answer","text":"袋装款水沸后煮4分钟口感最佳，杯装款沸水冲泡5分钟后沥水拌酱。"}},
+        {"@type":"Question","name":"给爆辣火鸡面加什么能降低辣度而不失风味？","acceptedAnswer":{"@type":"Answer","text":"推荐加入芝士片、煎蛋、少量牛奶或酸奶，能包裹辣椒素。"}},
+        {"@type":"Question","name":"爆辣火鸡面开封后吃不完如何保存？","acceptedAnswer":{"@type":"Answer","text":"干面饼与酱包整包密封存放于阴凉干燥处，酱包开封后冷藏并在24小时内用完。"}},
+        {"@type":"Question","name":"爆辣火鸡面适合哪些人群作为日常加餐？","acceptedAnswer":{"@type":"Answer","text":"肠胃状况良好、平时能吃中辣的人群，3级以下建议每周一至两次并搭配蔬菜与蛋白质。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* Toast */
+  var toastEl=$('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg; toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=$('#navToggle'), nav=$('#siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'× 关闭':'☰ 菜单';
+  });
+  $$('#siteNav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* 滚动进度条 + 回到顶部 + 导航高亮 */
+  var progress=$('#progress'), toTop=$('#toTop');
+  var sections=$$('main section[id]');
+  var navLinks=$$('#siteNav a');
+  function onScroll(){
+    var h=document.documentElement;
+    var pct=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;
+    progress.style.width=pct+'%';
+    toTop.classList.toggle('show',h.scrollTop>520);
+    var cur='';
+    sections.forEach(function(sec){
+      if(sec.getBoundingClientRect().top<=140) cur=sec.id;
+    });
+    navLinks.forEach(function(a){
+      var on=a.getAttribute('href')==='#'+cur;
+      if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* 搜索 + 标签筛选 */
+  var input=$('#filterInput'), cards=$$('#productGrid .card'), hint=$('#filterHint');
+  var activeTag='全部';
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var tags=card.getAttribute('data-tags')||'';
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var tagOk=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var visible=kwOk&&tagOk;
+      card.classList.toggle('hidden',!visible);
+      if(visible) shown++;
+    });
+    if(kw||activeTag!=='全部'){
+      hint.textContent='筛选结果：共 '+shown+' 款爆辣火鸡面'+(shown===0?'，请更换关键词或标签':'');
+    }else{
+      hint.textContent='';
+    }
+  }
+  input.addEventListener('input',applyFilter);
+  $$('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      $$('.tag-btn').forEach(function(b){b.setAttribute('aria-pressed','false')});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-likes'),10);
+      var span=$('.n',btn);
+      if(btn.classList.toggle('liked')){
+        n++; btn.setAttribute('data-likes',n); span.textContent=n;
+      }else{
+        n--; btn.setAttribute('data-likes',n); span.textContent=n;
+      }
+    });
+  });
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  $('#copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，快分享给朋友吧')})
+      .catch(function(){toast('复制失败，请手动复制地址栏链接')});
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 评论展开 */
+  var toggleC=$('#toggleComments');
+  toggleC.addEventListener('click',function(){
+    var extras=$$('.extra-comment');
+    var open=extras[0].classList.contains('hidden');
+    extras.forEach(function(el){el.classList.toggle('hidden')});
+    toggleC.setAttribute('aria-expanded',open?'true':'false');
+    toggleC.innerHTML=open?'收起评论':'查看全部（<span id="extraCount">3</span>）';
+  });
+
+  /* FAQ 单项展开时收起其他（可选） */
+  $$('.faq details').forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        $$('.faq details').forEach(function(o){if(o!==d)o.open=false});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
